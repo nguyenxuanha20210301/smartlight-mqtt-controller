@@ -1,0 +1,19 @@
+menu "SmartLight Controller Config"
+
+config WIFI_SSID
+    string "WiFi SSID"
+    default "YourSSID"
+
+config WIFI_PASS
+    string "WiFi Password"
+    default "YourPassword"
+
+config MQTT_URI
+    string "MQTT broker URI"
+    default "mqtt://<IPv4>:1883"
+
+config DEVICE_ID
+    string "Device ID"
+    default "dev01"
+
+endmenu
